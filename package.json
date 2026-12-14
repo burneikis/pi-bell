@@ -1,0 +1,16 @@
+{
+  "name": "pi-bell",
+  "version": "1.0.0",
+  "description": "Ring the terminal bell when the pi agent settles and is ready for input",
+  "keywords": ["pi-package", "pi-extension"],
+  "license": "MIT",
+  "author": "Alexander Burneikis",
+  "type": "module",
+  "files": ["index.ts", "README.md", "LICENSE"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
