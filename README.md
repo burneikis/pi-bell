@@ -7,5 +7,11 @@ The terminal decides what the bell does (urgency hint, sound, visual flash). Not
 ## Install
 
 ```
+pi install npm:@burneikis/pi-bell
+```
+
+Or from GitHub:
+
+```
 pi install git:github.com/burneikis/pi-bell
 ```

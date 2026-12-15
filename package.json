@@ -1,16 +1,36 @@
 {
-  "name": "pi-bell",
+  "name": "@burneikis/pi-bell",
   "version": "1.0.0",
   "description": "Ring the terminal bell when the pi agent settles and is ready for input",
-  "keywords": ["pi-package", "pi-extension"],
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
   "license": "MIT",
   "author": "Alexander Burneikis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burneikis/pi-bell.git"
+  },
+  "homepage": "https://github.com/burneikis/pi-bell#readme",
+  "bugs": {
+    "url": "https://github.com/burneikis/pi-bell/issues"
+  },
   "type": "module",
-  "files": ["index.ts", "README.md", "LICENSE"],
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
   "pi": {
-    "extensions": ["./index.ts"]
+    "extensions": [
+      "./index.ts"
+    ]
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
